@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Static Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 8%;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 60px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero-text span {
+      color: #38bdf8;
+    }
+
+    .hero-text p {
+      color: #cbd5e1;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      max-width: 550px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: #38bdf8;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: 0.3s;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(56,189,248,0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: #0ea5e9;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 30px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    .services {
+      padding: 100px 8%;
+      background: #111827;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 60px;
+    }
+
+    .section-title span {
+      color: #38bdf8;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 35px;
+      border-radius: 20px;
+      transition: 0.4s;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: #38bdf8;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      line-height: 1.7;
+    }
+
+    .about {
+      padding: 100px 8%;
+      display: flex;
+      gap: 50px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 450px;
+      border-radius: 25px;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-text h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: #cbd5e1;
+      line-height: 1.9;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 768px) {
+      .hero-text h1 {
+        font-size: 42px;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Applofy</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Build Modern <span>Web Experiences</span></h1>
+
+      <p>
+        Create beautiful websites with modern UI design, smooth layout, responsive structure, and fast performance.
+      </p>
+
+      <a href="#services" class="btn">Explore More</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Website">
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="section-title">Our <span>Services</span></h2>
+
+    <div class="service-grid">
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>
+          Modern responsive UI design with premium layout and smooth user experience.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Frontend Development</h3>
+        <p>
+          HTML, CSS, JavaScript, Tailwind and Bootstrap based fast websites.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Backend Integration</h3>
+        <p>
+          Laravel and PHP based backend systems with secure database integration.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="About">
+
+    <div class="about-text">
+      <h2>Why Choose Us?</h2>
+
+      <p>
+        We create professional websites that look modern and work perfectly on mobile, tablet and desktop devices.
+      </p>
+
+      <p>
+        This static template is fully responsive and ready to upload directly on Hostinger.
+      </p>
+
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    © 2026 Applofy. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
